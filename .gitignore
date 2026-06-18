@@ -63,3 +63,18 @@ catalog.json
 site/sitemap.xml
 site/llms.txt
 site/build-meta.js
+
+# AI model checkpoints and large artifacts
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.onnx
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local environment
+.venv/
+.env
